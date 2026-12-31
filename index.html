@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Central Limit Theorem — Interactive Simulation</title>
+  <meta name="description" content="Repeated sample means from a skewed source cascade across the field into a smooth Normal bell histogram." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="eyebrow">LAB-19 / THEORY · CLT</span>
+      <h1>Central Limit Theorem</h1>
+    </div>
+    <div class="actions">
+      <button id="themeBtn" type="button" class="btn">Day mode</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <canvas id="scene" aria-label="Central Limit Theorem interactive dot simulation"></canvas>
+    <section class="panel" aria-label="Simulation controls">
+      <p class="desc">Repeated sample means from a skewed source cascade across the field into a smooth Normal bell histogram.</p>
+      <label class="control">
+        <span>Simulation speed: <strong id="speedVal">1.0×</strong></span>
+        <input id="speedSlider" type="range" min="0.2" max="2.5" step="0.1" value="1.0" />
+      </label>
+      <div class="row">
+        <button id="pauseBtn" type="button" class="btn btn-primary">Pause</button>
+        <button id="resetBtn" type="button" class="btn">Reset</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="simulation.js"></script>
+</body>
+</html>
