@@ -1,5 +1,7 @@
 # Central Limit Theorem
 
+![Central Limit Theorem — Interactive Lab Simulation Preview](./assets/preview.jpg)
+
 An interactive zero-dependency HTML5 Canvas dot simulation exploring **theory · clt**.
 
 ## Overview
